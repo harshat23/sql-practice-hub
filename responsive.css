@@ -1,0 +1,51 @@
+/* Tablet */
+@media (max-width: 1140px) {
+  .site-head .wrap { flex-wrap: wrap; gap: 0 12px; }
+  .logo { margin-right: auto; }
+  #menu-button { display: inline-flex; }
+  #menu { display: none; flex: 1 0 100%; order: 5; padding: 8px 0 16px; }
+  #menu.open { display: block; max-height: calc(100vh - 80px); overflow-y: auto; }
+  #menu ul { flex-direction: column; }
+  #menu a { border-bottom: 0; border-left: 3px solid transparent; padding: 11px 14px; font-size: 1.05rem; }
+  .topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 960px) {
+  .hero .wrap, .task, .with-side, .play { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .hero { padding: 36px 0; }
+  .task .work { position: static; }
+  .side { display: none; }
+  .side-mobile { display: block; margin-bottom: 24px; }
+  .side-mobile ol { columns: 2; padding-left: 1.6em; }
+  .road, .board { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .filters { grid-template-columns: 1fr 1fr; }
+  .foot { grid-template-columns: 1fr 1fr; }
+}
+/* Phone */
+@media (max-width: 600px) {
+  body { font-size: 1rem; }
+  .wrap { width: calc(100% - 32px); }
+  .logo { font-size: 1.15rem; }
+  .logo svg { width: 28px; height: 28px; }
+  .band { padding: 38px 0; }
+  .daily { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .daily .button { justify-self: start; }
+  .stats .grid td { font-size: 1.8rem; }
+  .stats .grid th { font-size: .78rem; }
+  .stats .grid th, .stats .grid td { padding-inline: 8px; }
+  .rows li { grid-template-columns: 32px minmax(0, 1fr) auto; }
+  .rows .topic { grid-column: 2; grid-row: 2; font-size: .95rem; }
+  .side-mobile ol { columns: 1; }
+  .quiz-form, .search-row { grid-template-columns: minmax(0, 1fr); }
+  .tally div { flex-basis: 45%; border-bottom: 1px solid var(--line); }
+  .qa > div { padding-left: 8px; }
+  .next-list li { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media print {
+  .site-head, .site-foot, .side, .side-mobile, .console, .ad-space, .pager { display: none !important; }
+}

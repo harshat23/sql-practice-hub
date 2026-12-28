@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Months in a row: SQL challenge on Gaps and islands | SQL Practice Hub</title>
+<meta name="description" content="Find customers who ordered in at least 3 months in a row. Show the customer_name and the length of that run as months.">
+
+
+<meta property="og:site_name" content="SQL Practice Hub">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Months in a row: SQL challenge on Gaps and islands | SQL Practice Hub">
+<meta property="og:description" content="Find customers who ordered in at least 3 months in a row. Show the customer_name and the length of that run as months.">
+<meta name="theme-color" content="#0f1a22">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<script>try{var t=localStorage.getItem('sql-practice-hub:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<!-- ADSENSE CODE: the AdSense script belongs here, on every page. Set "adsenseClient" in site.config.json and build again. -->
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"Months in a row","description":"Find customers who ordered in at least 3 months in a row. Show the customer_name and the length of that run as months.","learningResourceType":"Challenge","educationalLevel":"Advanced","inLanguage":"en","isAccessibleForFree":true,"teaches":"Gaps and islands"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a>
+<nav id="menu" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../learn.html">Learn SQL</a></li><li><a href="../practice.html">Practice</a></li><li><a href="../challenges.html" aria-current="page">Challenges</a></li><li><a href="../interview.html">Interview Questions</a></li><li><a href="../about.html">About</a></li></ul><ul><li><a href="../playground.html">Playground</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<button id="theme" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../challenges.html">Challenges</a></li><li><span aria-current="page">Months in a row</span></li></ol></nav><h1>Months in a row</h1>
+<p class="meta" data-done="challenges|c:months-in-a-row"><span class="level Advanced">Advanced</span><span>Gaps and islands</span><span>30 points</span><span class="done-note"></span></p>
+<div class="task"><div>
+<p>Find customers who ordered in at least 3 months in a row. Show the <code>customer_name</code> and the length of that run as <code>months</code>.</p>
+<h2>Tables</h2><div class="schema"><p><b>orders</b> (order_id&nbsp;INTEGER, customer_name&nbsp;TEXT, product_id&nbsp;INTEGER, quantity&nbsp;INTEGER, order_date&nbsp;TEXT, status&nbsp;TEXT)</p><p class="grid-note">Sample data in orders: 15 rows, showing the first 4</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Sample data in orders"><table class="grid"><thead><tr><th scope="col" class="num">order_id</th><th scope="col">customer_name</th><th scope="col" class="num">product_id</th><th scope="col" class="num">quantity</th><th scope="col">order_date</th><th scope="col">status</th></tr></thead><tbody><tr><td class="num">101</td><td>Asha</td><td class="num">1</td><td class="num">2</td><td>2025-01-05</td><td>Delivered</td></tr><tr><td class="num">102</td><td>Bilal</td><td class="num">4</td><td class="num">10</td><td>2025-01-09</td><td>Delivered</td></tr><tr><td class="num">103</td><td>Asha</td><td class="num">2</td><td class="num">1</td><td>2025-01-21</td><td>Delivered</td></tr><tr><td class="num">104</td><td>Chitra</td><td class="num">6</td><td class="num">1</td><td>2025-02-02</td><td>Cancelled</td></tr></tbody></table></div></div>
+<h2>Expected output</h2><p class="grid-note">Expected output: 1 row</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Expected output"><table class="grid"><thead><tr><th scope="col">customer_name</th><th scope="col" class="num">months</th></tr></thead><tbody><tr><td>Dev</td><td class="num">3</td></tr></tbody></table></div>
+</div><div class="work"><h2 class="sr">Your answer</h2>
+<div class="console">
+<div class="console-top"><label for="sql-217">Your query</label><span>SQLite</span></div>
+<div class="editor"><pre aria-hidden="true"><code></code></pre><textarea id="sql-217" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="sql-217-s"></textarea></div>
+<div class="actions"><button type="button" class="" data-run>Run</button><button type="button" class="primary" data-check>Check answer</button><button type="button" data-reset>Reset</button></div>
+<p class="status" id="sql-217-s" role="status"></p><noscript><p class="status bad">Turn on JavaScript to run queries on this page.</p></noscript>
+<div class="results"></div>
+<script type="application/json">{"group":"challenges","id":"c:months-in-a-row","points":30,"solution":"WITH active AS (\n  SELECT DISTINCT customer_name,\n         CAST(strftime('%Y', order_date) AS INTEGER) * 12\n         + CAST(strftime('%m', order_date) AS INTEGER) AS m\n  FROM orders\n), runs AS (\n  SELECT customer_name, m,\n         m - ROW_NUMBER() OVER (PARTITION BY customer_name ORDER BY m) AS run_id\n  FROM active\n)\nSELECT customer_name, COUNT(*) AS months\nFROM runs\nGROUP BY customer_name, run_id\nHAVING COUNT(*) >= 3;"}</script>
+</div>
+<details class="reveal"><summary>Show hint</summary><div><p>Number each customer's months. The month number minus that row number stays the same inside a run.</p></div></details>
+<details class="reveal"><summary>Show solution and explanation</summary><div><pre class="code" tabindex="0"><code><i class="k">WITH</i> active <i class="k">AS</i> (
+  <i class="k">SELECT</i> <i class="k">DISTINCT</i> customer_name,
+         <i class="f">CAST</i>(<i class="f">strftime</i>(<i class="s">'%Y'</i>, order_date) <i class="k">AS</i> <i class="k">INTEGER</i>) * <i class="n">12</i>
+         + <i class="f">CAST</i>(<i class="f">strftime</i>(<i class="s">'%m'</i>, order_date) <i class="k">AS</i> <i class="k">INTEGER</i>) <i class="k">AS</i> m
+  <i class="k">FROM</i> orders
+), runs <i class="k">AS</i> (
+  <i class="k">SELECT</i> customer_name, m,
+         m - <i class="f">ROW_NUMBER</i>() <i class="k">OVER</i> (<i class="k">PARTITION</i> <i class="k">BY</i> customer_name <i class="k">ORDER</i> <i class="k">BY</i> m) <i class="k">AS</i> run_id
+  <i class="k">FROM</i> active
+)
+<i class="k">SELECT</i> customer_name, <i class="f">COUNT</i>(*) <i class="k">AS</i> months
+<i class="k">FROM</i> runs
+<i class="k">GROUP</i> <i class="k">BY</i> customer_name, run_id
+<i class="k">HAVING</i> <i class="f">COUNT</i>(*) &gt;= <i class="n">3</i>;</code></pre><p>This is the gaps and islands pattern. In a run without gaps, the month and the row number both grow by 1, so their difference stays constant and works as a group ID.</p></div></details>
+<p>Need a reminder? Read the lesson on <a href="../learn/row-number.html">ROW_NUMBER</a>.</p>
+</div></div>
+<nav class="pager" aria-label="Previous and next challenge"><a href="best-month-for-each-customer.html"><span>Previous challenge</span>Best month for each customer</a><a class="next" href="categories-that-go-together.html"><span>Next challenge</span>Categories that go together</a></nav></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot">
+<div><a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a><p class="muted" style="margin-top:14px">Free SQL lessons and practice that run in your browser. No account is needed.</p></div>
+<nav aria-labelledby="f1"><h2 id="f1">Learn</h2><ul><li><a href="../learn.html">SQL lessons</a></li><li><a href="../playground.html">Playground</a></li><li><a href="../interview.html">Interview questions</a></li></ul></nav>
+<nav aria-labelledby="f2"><h2 id="f2">Practise</h2><ul><li><a href="../practice.html">Practice questions</a></li><li><a href="../challenges.html" aria-current="page">Challenges</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<nav aria-labelledby="f3"><h2 id="f3">Site</h2><ul><li><a href="../about.html">About us</a></li><li><a href="../contact.html">Contact us</a></li><li><a href="../privacy-policy.html">Privacy policy</a></li><li><a href="../terms.html">Terms and conditions</a></li><li><a href="../disclaimer.html">Disclaimer</a></li></ul></nav>
+</div>
+<div class="foot-end"><p>Questions or a mistake to report? <a href="../contact.html">Contact us</a>.</p></div>
+</div></footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/highlight.js"></script>
+<script src="../js/sql-client.js"></script>
+<script src="../js/editor.js"></script>
+</body>
+</html>

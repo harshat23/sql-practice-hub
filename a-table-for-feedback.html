@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A table for feedback: SQL challenge on CREATE TABLE | SQL Practice Hub</title>
+<meta name="description" content="Create a table called feedback with feedback_id as an INTEGER primary key, student_id as an INTEGER that is required, and rating as an INTEGER. Then…">
+
+
+<meta property="og:site_name" content="SQL Practice Hub">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A table for feedback: SQL challenge on CREATE TABLE | SQL Practice Hub">
+<meta property="og:description" content="Create a table called feedback with feedback_id as an INTEGER primary key, student_id as an INTEGER that is required, and rating as an INTEGER. Then…">
+<meta name="theme-color" content="#0f1a22">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<script>try{var t=localStorage.getItem('sql-practice-hub:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<!-- ADSENSE CODE: the AdSense script belongs here, on every page. Set "adsenseClient" in site.config.json and build again. -->
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"A table for feedback","description":"Create a table called feedback with feedback_id as an INTEGER primary key, student_id as an INTEGER that is required, and rating as an INTEGER. Then add one row: ID 1, student 3, rating 4.","learningResourceType":"Challenge","educationalLevel":"Beginner","inLanguage":"en","isAccessibleForFree":true,"teaches":"CREATE TABLE"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a>
+<nav id="menu" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../learn.html">Learn SQL</a></li><li><a href="../practice.html">Practice</a></li><li><a href="../challenges.html" aria-current="page">Challenges</a></li><li><a href="../interview.html">Interview Questions</a></li><li><a href="../about.html">About</a></li></ul><ul><li><a href="../playground.html">Playground</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<button id="theme" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../challenges.html">Challenges</a></li><li><span aria-current="page">A table for feedback</span></li></ol></nav><h1>A table for feedback</h1>
+<p class="meta" data-done="challenges|c:a-table-for-feedback"><span class="level Beginner">Beginner</span><span>CREATE TABLE</span><span>10 points</span><span class="done-note"></span></p>
+<div class="task"><div>
+<p>Create a table called <code>feedback</code> with <code>feedback_id</code> as an INTEGER primary key, <code>student_id</code> as an INTEGER that is required, and <code>rating</code> as an INTEGER. Then add one row: ID 1, student 3, rating 4.</p>
+<h2>Tables</h2><div class="schema"><p><b>students</b> (student_id&nbsp;INTEGER, name&nbsp;TEXT, city&nbsp;TEXT, course&nbsp;TEXT, marks&nbsp;INTEGER, admission_year&nbsp;INTEGER, email&nbsp;TEXT)</p><p class="grid-note">Sample data in students: 12 rows, showing the first 4</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Sample data in students"><table class="grid"><thead><tr><th scope="col" class="num">student_id</th><th scope="col">name</th><th scope="col">city</th><th scope="col">course</th><th scope="col" class="num">marks</th><th scope="col" class="num">admission_year</th><th scope="col">email</th></tr></thead><tbody><tr><td class="num">1</td><td>Aarav Sharma</td><td>Hyderabad</td><td>Computer Science</td><td class="num">88</td><td class="num">2022</td><td>aarav@example.com</td></tr><tr><td class="num">2</td><td>Diya Menon</td><td>Chennai</td><td>Computer Science</td><td class="num">93</td><td class="num">2023</td><td>diya@example.com</td></tr><tr><td class="num">3</td><td>Kabir Khan</td><td>Hyderabad</td><td>Electronics</td><td class="num">71</td><td class="num">2022</td><td class="null">NULL</td></tr><tr><td class="num">4</td><td>Ishita Roy</td><td>Kolkata</td><td>Mathematics</td><td class="num">79</td><td class="num">2021</td><td>ishita@example.com</td></tr></tbody></table></div></div>
+<h2>Expected data</h2><p class="grid-note">The data after a correct answer: 1 row</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="The data after a correct answer"><table class="grid"><thead><tr><th scope="col" class="num">feedback_id</th><th scope="col" class="num">student_id</th><th scope="col" class="num">rating</th><th scope="col" class="num">required_columns</th></tr></thead><tbody><tr><td class="num">1</td><td class="num">3</td><td class="num">4</td><td class="num">2</td></tr></tbody></table></div>
+</div><div class="work"><h2 class="sr">Your answer</h2>
+<div class="console">
+<div class="console-top"><label for="sql-201">Your query</label><span>SQLite</span></div>
+<div class="editor"><pre aria-hidden="true"><code></code></pre><textarea id="sql-201" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="sql-201-s"></textarea></div>
+<div class="actions"><button type="button" class="" data-run>Run</button><button type="button" class="primary" data-check>Check answer</button><button type="button" data-reset>Reset</button></div>
+<p class="status" id="sql-201-s" role="status"></p><noscript><p class="status bad">Turn on JavaScript to run queries on this page.</p></noscript>
+<div class="results"></div>
+<script type="application/json">{"group":"challenges","id":"c:a-table-for-feedback","points":10,"solution":"CREATE TABLE feedback (\n  feedback_id INTEGER PRIMARY KEY,\n  student_id  INTEGER NOT NULL,\n  rating      INTEGER\n);\nINSERT INTO feedback (feedback_id, student_id, rating)\nVALUES (1, 3, 4);","after":"SELECT f.feedback_id, f.student_id, f.rating, (SELECT COUNT(*) FROM pragma_table_info('feedback') WHERE \"notnull\" = 1 OR pk = 1) AS required_columns FROM feedback AS f"}</script>
+</div>
+<details class="reveal"><summary>Show hint</summary><div><p>Two statements, with a semicolon after each.</p></div></details>
+<details class="reveal"><summary>Show solution and explanation</summary><div><pre class="code" tabindex="0"><code><i class="k">CREATE</i> <i class="k">TABLE</i> <i class="f">feedback</i> (
+  feedback_id <i class="k">INTEGER</i> <i class="k">PRIMARY</i> <i class="k">KEY</i>,
+  student_id  <i class="k">INTEGER</i> <i class="k">NOT</i> <i class="k">NULL</i>,
+  rating      <i class="k">INTEGER</i>
+);
+<i class="k">INSERT</i> <i class="k">INTO</i> <i class="f">feedback</i> (feedback_id, student_id, rating)
+<i class="k">VALUES</i> (<i class="n">1</i>, <i class="n">3</i>, <i class="n">4</i>);</code></pre><p>The table must exist before a row can go in, so the order of the statements matters. In a real system, add <code>CHECK (rating BETWEEN 1 AND 5)</code> as well.</p></div></details>
+<p>Need a reminder? Read the lesson on <a href="../learn/create-database-and-create-table.html">CREATE DATABASE and CREATE TABLE</a>.</p>
+</div></div>
+<nav class="pager" aria-label="Previous and next challenge"><a href="big-baskets.html"><span>Previous challenge</span>Big baskets</a><a class="next" href="lost-sales.html"><span>Next challenge</span>Lost sales</a></nav></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot">
+<div><a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a><p class="muted" style="margin-top:14px">Free SQL lessons and practice that run in your browser. No account is needed.</p></div>
+<nav aria-labelledby="f1"><h2 id="f1">Learn</h2><ul><li><a href="../learn.html">SQL lessons</a></li><li><a href="../playground.html">Playground</a></li><li><a href="../interview.html">Interview questions</a></li></ul></nav>
+<nav aria-labelledby="f2"><h2 id="f2">Practise</h2><ul><li><a href="../practice.html">Practice questions</a></li><li><a href="../challenges.html" aria-current="page">Challenges</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<nav aria-labelledby="f3"><h2 id="f3">Site</h2><ul><li><a href="../about.html">About us</a></li><li><a href="../contact.html">Contact us</a></li><li><a href="../privacy-policy.html">Privacy policy</a></li><li><a href="../terms.html">Terms and conditions</a></li><li><a href="../disclaimer.html">Disclaimer</a></li></ul></nav>
+</div>
+<div class="foot-end"><p>Questions or a mistake to report? <a href="../contact.html">Contact us</a>.</p></div>
+</div></footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/highlight.js"></script>
+<script src="../js/sql-client.js"></script>
+<script src="../js/editor.js"></script>
+</body>
+</html>

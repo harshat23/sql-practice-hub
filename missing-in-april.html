@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Missing in April: SQL challenge on Subqueries | SQL Practice Hub</title>
+<meta name="description" content="Show each customer_name who ordered in the first quarter of 2025 (January to March) but not in April 2025, once only. Sort by name.">
+
+
+<meta property="og:site_name" content="SQL Practice Hub">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Missing in April: SQL challenge on Subqueries | SQL Practice Hub">
+<meta property="og:description" content="Show each customer_name who ordered in the first quarter of 2025 (January to March) but not in April 2025, once only. Sort by name.">
+<meta name="theme-color" content="#0f1a22">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<script>try{var t=localStorage.getItem('sql-practice-hub:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<!-- ADSENSE CODE: the AdSense script belongs here, on every page. Set "adsenseClient" in site.config.json and build again. -->
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"Missing in April","description":"Show each customer_name who ordered in the first quarter of 2025 (January to March) but not in April 2025, once only. Sort by name.","learningResourceType":"Challenge","educationalLevel":"Intermediate","inLanguage":"en","isAccessibleForFree":true,"teaches":"Subqueries"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a>
+<nav id="menu" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../learn.html">Learn SQL</a></li><li><a href="../practice.html">Practice</a></li><li><a href="../challenges.html" aria-current="page">Challenges</a></li><li><a href="../interview.html">Interview Questions</a></li><li><a href="../about.html">About</a></li></ul><ul><li><a href="../playground.html">Playground</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<button id="theme" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../challenges.html">Challenges</a></li><li><span aria-current="page">Missing in April</span></li></ol></nav><h1>Missing in April</h1>
+<p class="meta" data-done="challenges|c:missing-in-april"><span class="level Intermediate">Intermediate</span><span>Subqueries</span><span>20 points</span><span class="done-note"></span></p>
+<div class="task"><div>
+<p>Show each <code>customer_name</code> who ordered in the first quarter of 2025 (January to March) but not in April 2025, once only. Sort by name.</p><p>The order of the rows matters.</p>
+<h2>Tables</h2><div class="schema"><p><b>orders</b> (order_id&nbsp;INTEGER, customer_name&nbsp;TEXT, product_id&nbsp;INTEGER, quantity&nbsp;INTEGER, order_date&nbsp;TEXT, status&nbsp;TEXT)</p><p class="grid-note">Sample data in orders: 15 rows, showing the first 4</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Sample data in orders"><table class="grid"><thead><tr><th scope="col" class="num">order_id</th><th scope="col">customer_name</th><th scope="col" class="num">product_id</th><th scope="col" class="num">quantity</th><th scope="col">order_date</th><th scope="col">status</th></tr></thead><tbody><tr><td class="num">101</td><td>Asha</td><td class="num">1</td><td class="num">2</td><td>2025-01-05</td><td>Delivered</td></tr><tr><td class="num">102</td><td>Bilal</td><td class="num">4</td><td class="num">10</td><td>2025-01-09</td><td>Delivered</td></tr><tr><td class="num">103</td><td>Asha</td><td class="num">2</td><td class="num">1</td><td>2025-01-21</td><td>Delivered</td></tr><tr><td class="num">104</td><td>Chitra</td><td class="num">6</td><td class="num">1</td><td>2025-02-02</td><td>Cancelled</td></tr></tbody></table></div></div>
+<h2>Expected output</h2><p class="grid-note">Expected output: 2 rows</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Expected output"><table class="grid"><thead><tr><th scope="col">customer_name</th></tr></thead><tbody><tr><td>Chitra</td></tr><tr><td>Farhan</td></tr></tbody></table></div>
+</div><div class="work"><h2 class="sr">Your answer</h2>
+<div class="console">
+<div class="console-top"><label for="sql-210">Your query</label><span>SQLite</span></div>
+<div class="editor"><pre aria-hidden="true"><code></code></pre><textarea id="sql-210" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="sql-210-s"></textarea></div>
+<div class="actions"><button type="button" class="" data-run>Run</button><button type="button" class="primary" data-check>Check answer</button><button type="button" data-reset>Reset</button></div>
+<p class="status" id="sql-210-s" role="status"></p><noscript><p class="status bad">Turn on JavaScript to run queries on this page.</p></noscript>
+<div class="results"></div>
+<script type="application/json">{"group":"challenges","id":"c:missing-in-april","points":20,"solution":"SELECT customer_name\nFROM orders\nWHERE order_date >= '2025-01-01' AND order_date \u003c '2025-04-01'\nEXCEPT\nSELECT customer_name\nFROM orders\nWHERE order_date >= '2025-04-01' AND order_date \u003c '2025-05-01'\nORDER BY customer_name;","ordered":true}</script>
+</div>
+<details class="reveal"><summary>Show hint</summary><div><p>EXCEPT works well here, and so does NOT EXISTS.</p></div></details>
+<details class="reveal"><summary>Show solution and explanation</summary><div><pre class="code" tabindex="0"><code><i class="k">SELECT</i> customer_name
+<i class="k">FROM</i> orders
+<i class="k">WHERE</i> order_date &gt;= <i class="s">'2025-01-01'</i> <i class="k">AND</i> order_date &lt; <i class="s">'2025-04-01'</i>
+<i class="k">EXCEPT</i>
+<i class="k">SELECT</i> customer_name
+<i class="k">FROM</i> orders
+<i class="k">WHERE</i> order_date &gt;= <i class="s">'2025-04-01'</i> <i class="k">AND</i> order_date &lt; <i class="s">'2025-05-01'</i>
+<i class="k">ORDER</i> <i class="k">BY</i> customer_name;</code></pre><p><code>EXCEPT</code> takes the first list and removes everyone in the second. It also removes repeats. Oracle traditionally calls it <code>MINUS</code>.</p></div></details>
+<p>Need a reminder? Read the lesson on <a href="../learn/subqueries.html">Subqueries</a>.</p>
+</div></div>
+<nav class="pager" aria-label="Previous and next challenge"><a href="price-rise-with-a-limit.html"><span>Previous challenge</span>Price rise with a limit</a><a class="next" href="average-order-by-category.html"><span>Next challenge</span>Average order by category</a></nav></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot">
+<div><a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a><p class="muted" style="margin-top:14px">Free SQL lessons and practice that run in your browser. No account is needed.</p></div>
+<nav aria-labelledby="f1"><h2 id="f1">Learn</h2><ul><li><a href="../learn.html">SQL lessons</a></li><li><a href="../playground.html">Playground</a></li><li><a href="../interview.html">Interview questions</a></li></ul></nav>
+<nav aria-labelledby="f2"><h2 id="f2">Practise</h2><ul><li><a href="../practice.html">Practice questions</a></li><li><a href="../challenges.html" aria-current="page">Challenges</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<nav aria-labelledby="f3"><h2 id="f3">Site</h2><ul><li><a href="../about.html">About us</a></li><li><a href="../contact.html">Contact us</a></li><li><a href="../privacy-policy.html">Privacy policy</a></li><li><a href="../terms.html">Terms and conditions</a></li><li><a href="../disclaimer.html">Disclaimer</a></li></ul></nav>
+</div>
+<div class="foot-end"><p>Questions or a mistake to report? <a href="../contact.html">Contact us</a>.</p></div>
+</div></footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/highlight.js"></script>
+<script src="../js/sql-client.js"></script>
+<script src="../js/editor.js"></script>
+</body>
+</html>
