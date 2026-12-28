@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock value by category: SQL question on GROUP BY | SQL Practice Hub</title>
+<meta name="description" content="Show each category and the value of its stock (price times stock, added up) as stock_value.">
+
+
+<meta property="og:site_name" content="SQL Practice Hub">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Stock value by category: SQL question on GROUP BY | SQL Practice Hub">
+<meta property="og:description" content="Show each category and the value of its stock (price times stock, added up) as stock_value.">
+<meta name="theme-color" content="#0f1a22">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<script>try{var t=localStorage.getItem('sql-practice-hub:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<!-- ADSENSE CODE: the AdSense script belongs here, on every page. Set "adsenseClient" in site.config.json and build again. -->
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"Stock value by category","description":"Show each category and the value of its stock (price times stock, added up) as stock_value.","learningResourceType":"Practice problem","educationalLevel":"Intermediate","inLanguage":"en","isAccessibleForFree":true,"teaches":"GROUP BY"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a>
+<nav id="menu" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../learn.html">Learn SQL</a></li><li><a href="../practice.html" aria-current="page">Practice</a></li><li><a href="../challenges.html">Challenges</a></li><li><a href="../interview.html">Interview Questions</a></li><li><a href="../about.html">About</a></li></ul><ul><li><a href="../playground.html">Playground</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<button id="theme" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../practice.html">Practice</a></li><li><span aria-current="page">Stock value by category</span></li></ol></nav><h1>Stock value by category</h1>
+<p class="meta" data-done="practice|p:stock-value-by-category"><span class="level Intermediate">Intermediate</span><span>GROUP BY</span><span>Question 43 of 100</span><span class="done-note"></span></p>
+<div class="task"><div>
+<p>Show each <code>category</code> and the value of its stock (price times stock, added up) as <code>stock_value</code>.</p>
+<h2>Tables</h2><div class="schema"><p><b>products</b> (product_id&nbsp;INTEGER, name&nbsp;TEXT, category&nbsp;TEXT, price&nbsp;REAL, stock&nbsp;INTEGER)</p><p class="grid-note">Sample data in products: 10 rows, showing the first 4</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Sample data in products"><table class="grid"><thead><tr><th scope="col" class="num">product_id</th><th scope="col">name</th><th scope="col">category</th><th scope="col" class="num">price</th><th scope="col" class="num">stock</th></tr></thead><tbody><tr><td class="num">1</td><td>Wireless Mouse</td><td>Electronics</td><td class="num">799</td><td class="num">120</td></tr><tr><td class="num">2</td><td>Mechanical Keyboard</td><td>Electronics</td><td class="num">3499</td><td class="num">35</td></tr><tr><td class="num">3</td><td>USB-C Cable</td><td>Electronics</td><td class="num">299</td><td class="num">300</td></tr><tr><td class="num">4</td><td>Notebook Pack</td><td>Stationery</td><td class="num">180</td><td class="num">500</td></tr></tbody></table></div></div>
+<h2>Expected output</h2><p class="grid-note">Expected output: 4 rows</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Expected output"><table class="grid"><thead><tr><th scope="col">category</th><th scope="col" class="num">stock_value</th></tr></thead><tbody><tr><td>Electronics</td><td class="num">343223</td></tr><tr><td>Home</td><td class="num">51960</td></tr><tr><td>Stationery</td><td class="num">168000</td></tr><tr><td>Travel</td><td class="num">88257</td></tr></tbody></table></div>
+</div><div class="work"><h2 class="sr">Your answer</h2>
+<div class="console">
+<div class="console-top"><label for="sql-134">Your query</label><span>SQLite</span></div>
+<div class="editor"><pre aria-hidden="true"><code></code></pre><textarea id="sql-134" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="sql-134-s"></textarea></div>
+<div class="actions"><button type="button" class="" data-run>Run</button><button type="button" class="primary" data-check>Check answer</button><button type="button" data-reset>Reset</button></div>
+<p class="status" id="sql-134-s" role="status"></p><noscript><p class="status bad">Turn on JavaScript to run queries on this page.</p></noscript>
+<div class="results"></div>
+<script type="application/json">{"group":"practice","id":"p:stock-value-by-category","solution":"SELECT category, SUM(price * stock) AS stock_value\nFROM products\nGROUP BY category;"}</script>
+</div>
+<details class="reveal"><summary>Show hint</summary><div><p>Put the multiplication inside SUM.</p></div></details>
+<details class="reveal"><summary>Show solution</summary><div><pre class="code" tabindex="0"><code><i class="k">SELECT</i> category, <i class="f">SUM</i>(price * stock) <i class="k">AS</i> stock_value
+<i class="k">FROM</i> products
+<i class="k">GROUP</i> <i class="k">BY</i> category;</code></pre><p>Multiply for each row first, then add. <code>SUM(price) * SUM(stock)</code> would be wrong.</p></div></details>
+<p>Need a reminder? Read the lesson on <a href="../learn/group-by.html">GROUP BY</a>.</p>
+</div></div>
+<nav class="pager" aria-label="Previous and next question"><a href="hires-per-year.html"><span>Previous question</span>Hires per year</a><a class="next" href="average-marks-by-course.html"><span>Next question</span>Average marks by course</a></nav></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot">
+<div><a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a><p class="muted" style="margin-top:14px">Free SQL lessons and practice that run in your browser. No account is needed.</p></div>
+<nav aria-labelledby="f1"><h2 id="f1">Learn</h2><ul><li><a href="../learn.html">SQL lessons</a></li><li><a href="../playground.html">Playground</a></li><li><a href="../interview.html">Interview questions</a></li></ul></nav>
+<nav aria-labelledby="f2"><h2 id="f2">Practise</h2><ul><li><a href="../practice.html" aria-current="page">Practice questions</a></li><li><a href="../challenges.html">Challenges</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<nav aria-labelledby="f3"><h2 id="f3">Site</h2><ul><li><a href="../about.html">About us</a></li><li><a href="../contact.html">Contact us</a></li><li><a href="../privacy-policy.html">Privacy policy</a></li><li><a href="../terms.html">Terms and conditions</a></li><li><a href="../disclaimer.html">Disclaimer</a></li></ul></nav>
+</div>
+<div class="foot-end"><p>Questions or a mistake to report? <a href="../contact.html">Contact us</a>.</p></div>
+</div></footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/highlight.js"></script>
+<script src="../js/sql-client.js"></script>
+<script src="../js/editor.js"></script>
+</body>
+</html>

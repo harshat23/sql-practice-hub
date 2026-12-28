@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cities we serve: SQL question on DISTINCT | SQL Practice Hub</title>
+<meta name="description" content="Show each city that has a department, once only.">
+
+
+<meta property="og:site_name" content="SQL Practice Hub">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cities we serve: SQL question on DISTINCT | SQL Practice Hub">
+<meta property="og:description" content="Show each city that has a department, once only.">
+<meta name="theme-color" content="#0f1a22">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<script>try{var t=localStorage.getItem('sql-practice-hub:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<!-- ADSENSE CODE: the AdSense script belongs here, on every page. Set "adsenseClient" in site.config.json and build again. -->
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"Cities we serve","description":"Show each city that has a department, once only.","learningResourceType":"Practice problem","educationalLevel":"Beginner","inLanguage":"en","isAccessibleForFree":true,"teaches":"DISTINCT"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a>
+<nav id="menu" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../learn.html">Learn SQL</a></li><li><a href="../practice.html" aria-current="page">Practice</a></li><li><a href="../challenges.html">Challenges</a></li><li><a href="../interview.html">Interview Questions</a></li><li><a href="../about.html">About</a></li></ul><ul><li><a href="../playground.html">Playground</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<button id="theme" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../practice.html">Practice</a></li><li><span aria-current="page">Cities we serve</span></li></ol></nav><h1>Cities we serve</h1>
+<p class="meta" data-done="practice|p:cities-we-serve"><span class="level Beginner">Beginner</span><span>DISTINCT</span><span>Question 22 of 100</span><span class="done-note"></span></p>
+<div class="task"><div>
+<p>Show each <code>city</code> that has a department, once only.</p>
+<h2>Tables</h2><div class="schema"><p><b>departments</b> (department_id&nbsp;INTEGER, name&nbsp;TEXT, city&nbsp;TEXT, budget&nbsp;INTEGER)</p><p class="grid-note">Sample data in departments: 5 rows, showing the first 4</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Sample data in departments"><table class="grid"><thead><tr><th scope="col" class="num">department_id</th><th scope="col">name</th><th scope="col">city</th><th scope="col" class="num">budget</th></tr></thead><tbody><tr><td class="num">1</td><td>Engineering</td><td>Bengaluru</td><td class="num">900000</td></tr><tr><td class="num">2</td><td>Sales</td><td>Mumbai</td><td class="num">500000</td></tr><tr><td class="num">3</td><td>Finance</td><td>Mumbai</td><td class="num">420000</td></tr><tr><td class="num">4</td><td>Support</td><td>Pune</td><td class="num">260000</td></tr></tbody></table></div></div>
+<h2>Expected output</h2><p class="grid-note">Expected output: 4 rows</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Expected output"><table class="grid"><thead><tr><th scope="col">city</th></tr></thead><tbody><tr><td>Bengaluru</td></tr><tr><td>Mumbai</td></tr><tr><td>Pune</td></tr><tr><td>Delhi</td></tr></tbody></table></div>
+</div><div class="work"><h2 class="sr">Your answer</h2>
+<div class="console">
+<div class="console-top"><label for="sql-113">Your query</label><span>SQLite</span></div>
+<div class="editor"><pre aria-hidden="true"><code></code></pre><textarea id="sql-113" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="sql-113-s"></textarea></div>
+<div class="actions"><button type="button" class="" data-run>Run</button><button type="button" class="primary" data-check>Check answer</button><button type="button" data-reset>Reset</button></div>
+<p class="status" id="sql-113-s" role="status"></p><noscript><p class="status bad">Turn on JavaScript to run queries on this page.</p></noscript>
+<div class="results"></div>
+<script type="application/json">{"group":"practice","id":"p:cities-we-serve","solution":"SELECT DISTINCT city\nFROM departments;"}</script>
+</div>
+<details class="reveal"><summary>Show hint</summary><div><p>Mumbai has two departments but should appear once.</p></div></details>
+<details class="reveal"><summary>Show solution</summary><div><pre class="code" tabindex="0"><code><i class="k">SELECT</i> <i class="k">DISTINCT</i> city
+<i class="k">FROM</i> departments;</code></pre><p><code>DISTINCT</code> removes repeated rows from the result.</p></div></details>
+<p>Need a reminder? Read the lesson on <a href="../learn/distinct.html">DISTINCT</a>.</p>
+</div></div>
+<nav class="pager" aria-label="Previous and next question"><a href="newest-intake-best-marks.html"><span>Previous question</span>Newest intake, best marks</a><a class="next" href="course-and-city-pairs.html"><span>Next question</span>Course and city pairs</a></nav></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot">
+<div><a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a><p class="muted" style="margin-top:14px">Free SQL lessons and practice that run in your browser. No account is needed.</p></div>
+<nav aria-labelledby="f1"><h2 id="f1">Learn</h2><ul><li><a href="../learn.html">SQL lessons</a></li><li><a href="../playground.html">Playground</a></li><li><a href="../interview.html">Interview questions</a></li></ul></nav>
+<nav aria-labelledby="f2"><h2 id="f2">Practise</h2><ul><li><a href="../practice.html" aria-current="page">Practice questions</a></li><li><a href="../challenges.html">Challenges</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<nav aria-labelledby="f3"><h2 id="f3">Site</h2><ul><li><a href="../about.html">About us</a></li><li><a href="../contact.html">Contact us</a></li><li><a href="../privacy-policy.html">Privacy policy</a></li><li><a href="../terms.html">Terms and conditions</a></li><li><a href="../disclaimer.html">Disclaimer</a></li></ul></nav>
+</div>
+<div class="foot-end"><p>Questions or a mistake to report? <a href="../contact.html">Contact us</a>.</p></div>
+</div></footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/highlight.js"></script>
+<script src="../js/sql-client.js"></script>
+<script src="../js/editor.js"></script>
+</body>
+</html>

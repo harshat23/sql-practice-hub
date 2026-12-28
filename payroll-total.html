@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payroll total: SQL question on Aggregate functions | SQL Practice Hub</title>
+<meta name="description" content="Show the total of all salaries as payroll and the number of employees as staff.">
+
+
+<meta property="og:site_name" content="SQL Practice Hub">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Payroll total: SQL question on Aggregate functions | SQL Practice Hub">
+<meta property="og:description" content="Show the total of all salaries as payroll and the number of employees as staff.">
+<meta name="theme-color" content="#0f1a22">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<script>try{var t=localStorage.getItem('sql-practice-hub:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<!-- ADSENSE CODE: the AdSense script belongs here, on every page. Set "adsenseClient" in site.config.json and build again. -->
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"Payroll total","description":"Show the total of all salaries as payroll and the number of employees as staff.","learningResourceType":"Practice problem","educationalLevel":"Intermediate","inLanguage":"en","isAccessibleForFree":true,"teaches":"Aggregate functions"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a>
+<nav id="menu" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../learn.html">Learn SQL</a></li><li><a href="../practice.html" aria-current="page">Practice</a></li><li><a href="../challenges.html">Challenges</a></li><li><a href="../interview.html">Interview Questions</a></li><li><a href="../about.html">About</a></li></ul><ul><li><a href="../playground.html">Playground</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<button id="theme" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../practice.html">Practice</a></li><li><span aria-current="page">Payroll total</span></li></ol></nav><h1>Payroll total</h1>
+<p class="meta" data-done="practice|p:payroll-total"><span class="level Intermediate">Intermediate</span><span>Aggregate functions</span><span>Question 36 of 100</span><span class="done-note"></span></p>
+<div class="task"><div>
+<p>Show the total of all salaries as <code>payroll</code> and the number of employees as <code>staff</code>.</p>
+<h2>Tables</h2><div class="schema"><p><b>employees</b> (employee_id&nbsp;INTEGER, name&nbsp;TEXT, department_id&nbsp;INTEGER, job_title&nbsp;TEXT, salary&nbsp;INTEGER, hire_date&nbsp;TEXT, manager_id&nbsp;INTEGER)</p><p class="grid-note">Sample data in employees: 16 rows, showing the first 4</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Sample data in employees"><table class="grid"><thead><tr><th scope="col" class="num">employee_id</th><th scope="col">name</th><th scope="col" class="num">department_id</th><th scope="col">job_title</th><th scope="col" class="num">salary</th><th scope="col">hire_date</th><th scope="col" class="num">manager_id</th></tr></thead><tbody><tr><td class="num">1</td><td>Meera Nair</td><td class="num">1</td><td>Engineering Manager</td><td class="num">145000</td><td>2016-03-14</td><td class="null">NULL</td></tr><tr><td class="num">2</td><td>Arjun Rao</td><td class="num">1</td><td>Senior Developer</td><td class="num">112000</td><td>2018-07-02</td><td class="num">1</td></tr><tr><td class="num">3</td><td>Sana Qureshi</td><td class="num">1</td><td>Developer</td><td class="num">84000</td><td>2021-01-18</td><td class="num">2</td></tr><tr><td class="num">4</td><td>David Mathew</td><td class="num">1</td><td>Developer</td><td class="num">84000</td><td>2022-06-06</td><td class="num">2</td></tr></tbody></table></div></div>
+<h2>Expected output</h2><p class="grid-note">Expected output: 1 row</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Expected output"><table class="grid"><thead><tr><th scope="col" class="num">payroll</th><th scope="col" class="num">staff</th></tr></thead><tbody><tr><td class="num">1234000</td><td class="num">16</td></tr></tbody></table></div>
+</div><div class="work"><h2 class="sr">Your answer</h2>
+<div class="console">
+<div class="console-top"><label for="sql-127">Your query</label><span>SQLite</span></div>
+<div class="editor"><pre aria-hidden="true"><code></code></pre><textarea id="sql-127" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="sql-127-s"></textarea></div>
+<div class="actions"><button type="button" class="" data-run>Run</button><button type="button" class="primary" data-check>Check answer</button><button type="button" data-reset>Reset</button></div>
+<p class="status" id="sql-127-s" role="status"></p><noscript><p class="status bad">Turn on JavaScript to run queries on this page.</p></noscript>
+<div class="results"></div>
+<script type="application/json">{"group":"practice","id":"p:payroll-total","solution":"SELECT SUM(salary) AS payroll, COUNT(*) AS staff\nFROM employees;"}</script>
+</div>
+<details class="reveal"><summary>Show hint</summary><div><p>Two aggregates can stand side by side.</p></div></details>
+<details class="reveal"><summary>Show solution</summary><div><pre class="code" tabindex="0"><code><i class="k">SELECT</i> <i class="f">SUM</i>(salary) <i class="k">AS</i> payroll, <i class="f">COUNT</i>(*) <i class="k">AS</i> staff
+<i class="k">FROM</i> employees;</code></pre><p>With no <code>GROUP BY</code>, the whole table is one group.</p></div></details>
+<p>Need a reminder? Read the lesson on <a href="../learn/aggregate-functions.html">Aggregate functions</a>.</p>
+</div></div>
+<nav class="pager" aria-label="Previous and next question"><a href="remove-products-nobody-ordered.html"><span>Previous question</span>Remove products nobody ordered</a><a class="next" href="price-gap.html"><span>Next question</span>Price gap</a></nav></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot">
+<div><a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a><p class="muted" style="margin-top:14px">Free SQL lessons and practice that run in your browser. No account is needed.</p></div>
+<nav aria-labelledby="f1"><h2 id="f1">Learn</h2><ul><li><a href="../learn.html">SQL lessons</a></li><li><a href="../playground.html">Playground</a></li><li><a href="../interview.html">Interview questions</a></li></ul></nav>
+<nav aria-labelledby="f2"><h2 id="f2">Practise</h2><ul><li><a href="../practice.html" aria-current="page">Practice questions</a></li><li><a href="../challenges.html">Challenges</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<nav aria-labelledby="f3"><h2 id="f3">Site</h2><ul><li><a href="../about.html">About us</a></li><li><a href="../contact.html">Contact us</a></li><li><a href="../privacy-policy.html">Privacy policy</a></li><li><a href="../terms.html">Terms and conditions</a></li><li><a href="../disclaimer.html">Disclaimer</a></li></ul></nav>
+</div>
+<div class="foot-end"><p>Questions or a mistake to report? <a href="../contact.html">Contact us</a>.</p></div>
+</div></footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/highlight.js"></script>
+<script src="../js/sql-client.js"></script>
+<script src="../js/editor.js"></script>
+</body>
+</html>

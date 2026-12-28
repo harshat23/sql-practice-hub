@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strict courses: SQL question on HAVING | SQL Practice Hub</title>
+<meta name="description" content="Show each course where the lowest marks are below 50, with that value as lowest.">
+
+
+<meta property="og:site_name" content="SQL Practice Hub">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Strict courses: SQL question on HAVING | SQL Practice Hub">
+<meta property="og:description" content="Show each course where the lowest marks are below 50, with that value as lowest.">
+<meta name="theme-color" content="#0f1a22">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<script>try{var t=localStorage.getItem('sql-practice-hub:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<!-- ADSENSE CODE: the AdSense script belongs here, on every page. Set "adsenseClient" in site.config.json and build again. -->
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"Strict courses","description":"Show each course where the lowest marks are below 50, with that value as lowest.","learningResourceType":"Practice problem","educationalLevel":"Intermediate","inLanguage":"en","isAccessibleForFree":true,"teaches":"HAVING"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a>
+<nav id="menu" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../learn.html">Learn SQL</a></li><li><a href="../practice.html" aria-current="page">Practice</a></li><li><a href="../challenges.html">Challenges</a></li><li><a href="../interview.html">Interview Questions</a></li><li><a href="../about.html">About</a></li></ul><ul><li><a href="../playground.html">Playground</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<button id="theme" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../practice.html">Practice</a></li><li><span aria-current="page">Strict courses</span></li></ol></nav><h1>Strict courses</h1>
+<p class="meta" data-done="practice|p:strict-courses"><span class="level Intermediate">Intermediate</span><span>HAVING</span><span>Question 46 of 100</span><span class="done-note"></span></p>
+<div class="task"><div>
+<p>Show each <code>course</code> where the lowest marks are below 50, with that value as <code>lowest</code>.</p>
+<h2>Tables</h2><div class="schema"><p><b>students</b> (student_id&nbsp;INTEGER, name&nbsp;TEXT, city&nbsp;TEXT, course&nbsp;TEXT, marks&nbsp;INTEGER, admission_year&nbsp;INTEGER, email&nbsp;TEXT)</p><p class="grid-note">Sample data in students: 12 rows, showing the first 4</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Sample data in students"><table class="grid"><thead><tr><th scope="col" class="num">student_id</th><th scope="col">name</th><th scope="col">city</th><th scope="col">course</th><th scope="col" class="num">marks</th><th scope="col" class="num">admission_year</th><th scope="col">email</th></tr></thead><tbody><tr><td class="num">1</td><td>Aarav Sharma</td><td>Hyderabad</td><td>Computer Science</td><td class="num">88</td><td class="num">2022</td><td>aarav@example.com</td></tr><tr><td class="num">2</td><td>Diya Menon</td><td>Chennai</td><td>Computer Science</td><td class="num">93</td><td class="num">2023</td><td>diya@example.com</td></tr><tr><td class="num">3</td><td>Kabir Khan</td><td>Hyderabad</td><td>Electronics</td><td class="num">71</td><td class="num">2022</td><td class="null">NULL</td></tr><tr><td class="num">4</td><td>Ishita Roy</td><td>Kolkata</td><td>Mathematics</td><td class="num">79</td><td class="num">2021</td><td>ishita@example.com</td></tr></tbody></table></div></div>
+<h2>Expected output</h2><p class="grid-note">Expected output: 2 rows</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Expected output"><table class="grid"><thead><tr><th scope="col">course</th><th scope="col" class="num">lowest</th></tr></thead><tbody><tr><td>Commerce</td><td class="num">38</td></tr><tr><td>Electronics</td><td class="num">45</td></tr></tbody></table></div>
+</div><div class="work"><h2 class="sr">Your answer</h2>
+<div class="console">
+<div class="console-top"><label for="sql-137">Your query</label><span>SQLite</span></div>
+<div class="editor"><pre aria-hidden="true"><code></code></pre><textarea id="sql-137" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="sql-137-s"></textarea></div>
+<div class="actions"><button type="button" class="" data-run>Run</button><button type="button" class="primary" data-check>Check answer</button><button type="button" data-reset>Reset</button></div>
+<p class="status" id="sql-137-s" role="status"></p><noscript><p class="status bad">Turn on JavaScript to run queries on this page.</p></noscript>
+<div class="results"></div>
+<script type="application/json">{"group":"practice","id":"p:strict-courses","solution":"SELECT course, MIN(marks) AS lowest\nFROM students\nGROUP BY course\nHAVING MIN(marks) \u003c 50;"}</script>
+</div>
+<details class="reveal"><summary>Show hint</summary><div><p>MIN(marks) in HAVING.</p></div></details>
+<details class="reveal"><summary>Show solution</summary><div><pre class="code" tabindex="0"><code><i class="k">SELECT</i> course, <i class="f">MIN</i>(marks) <i class="k">AS</i> lowest
+<i class="k">FROM</i> students
+<i class="k">GROUP</i> <i class="k">BY</i> course
+<i class="k">HAVING</i> <i class="f">MIN</i>(marks) &lt; <i class="n">50</i>;</code></pre><p><code>HAVING</code> can use any aggregate, not only the count.</p></div></details>
+<p>Need a reminder? Read the lesson on <a href="../learn/having.html">HAVING</a>.</p>
+</div></div>
+<nav class="pager" aria-label="Previous and next question"><a href="busy-customers.html"><span>Previous question</span>Busy customers</a><a class="next" href="delivered-volume.html"><span>Next question</span>Delivered volume</a></nav></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot">
+<div><a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a><p class="muted" style="margin-top:14px">Free SQL lessons and practice that run in your browser. No account is needed.</p></div>
+<nav aria-labelledby="f1"><h2 id="f1">Learn</h2><ul><li><a href="../learn.html">SQL lessons</a></li><li><a href="../playground.html">Playground</a></li><li><a href="../interview.html">Interview questions</a></li></ul></nav>
+<nav aria-labelledby="f2"><h2 id="f2">Practise</h2><ul><li><a href="../practice.html" aria-current="page">Practice questions</a></li><li><a href="../challenges.html">Challenges</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<nav aria-labelledby="f3"><h2 id="f3">Site</h2><ul><li><a href="../about.html">About us</a></li><li><a href="../contact.html">Contact us</a></li><li><a href="../privacy-policy.html">Privacy policy</a></li><li><a href="../terms.html">Terms and conditions</a></li><li><a href="../disclaimer.html">Disclaimer</a></li></ul></nav>
+</div>
+<div class="foot-end"><p>Questions or a mistake to report? <a href="../contact.html">Contact us</a>.</p></div>
+</div></footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/highlight.js"></script>
+<script src="../js/sql-client.js"></script>
+<script src="../js/editor.js"></script>
+</body>
+</html>

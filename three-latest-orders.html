@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three latest orders: SQL question on LIMIT | SQL Practice Hub</title>
+<meta name="description" content="Show the order_id and order_date of the three most recent orders, newest first.">
+
+
+<meta property="og:site_name" content="SQL Practice Hub">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Three latest orders: SQL question on LIMIT | SQL Practice Hub">
+<meta property="og:description" content="Show the order_id and order_date of the three most recent orders, newest first.">
+<meta name="theme-color" content="#0f1a22">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<script>try{var t=localStorage.getItem('sql-practice-hub:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<!-- ADSENSE CODE: the AdSense script belongs here, on every page. Set "adsenseClient" in site.config.json and build again. -->
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"Three latest orders","description":"Show the order_id and order_date of the three most recent orders, newest first.","learningResourceType":"Practice problem","educationalLevel":"Beginner","inLanguage":"en","isAccessibleForFree":true,"teaches":"LIMIT"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a>
+<nav id="menu" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../learn.html">Learn SQL</a></li><li><a href="../practice.html" aria-current="page">Practice</a></li><li><a href="../challenges.html">Challenges</a></li><li><a href="../interview.html">Interview Questions</a></li><li><a href="../about.html">About</a></li></ul><ul><li><a href="../playground.html">Playground</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<button id="theme" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../practice.html">Practice</a></li><li><span aria-current="page">Three latest orders</span></li></ol></nav><h1>Three latest orders</h1>
+<p class="meta" data-done="practice|p:three-latest-orders"><span class="level Beginner">Beginner</span><span>LIMIT</span><span>Question 24 of 100</span><span class="done-note"></span></p>
+<div class="task"><div>
+<p>Show the <code>order_id</code> and <code>order_date</code> of the three most recent orders, newest first.</p><p>The order of the rows matters.</p>
+<h2>Tables</h2><div class="schema"><p><b>orders</b> (order_id&nbsp;INTEGER, customer_name&nbsp;TEXT, product_id&nbsp;INTEGER, quantity&nbsp;INTEGER, order_date&nbsp;TEXT, status&nbsp;TEXT)</p><p class="grid-note">Sample data in orders: 15 rows, showing the first 4</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Sample data in orders"><table class="grid"><thead><tr><th scope="col" class="num">order_id</th><th scope="col">customer_name</th><th scope="col" class="num">product_id</th><th scope="col" class="num">quantity</th><th scope="col">order_date</th><th scope="col">status</th></tr></thead><tbody><tr><td class="num">101</td><td>Asha</td><td class="num">1</td><td class="num">2</td><td>2025-01-05</td><td>Delivered</td></tr><tr><td class="num">102</td><td>Bilal</td><td class="num">4</td><td class="num">10</td><td>2025-01-09</td><td>Delivered</td></tr><tr><td class="num">103</td><td>Asha</td><td class="num">2</td><td class="num">1</td><td>2025-01-21</td><td>Delivered</td></tr><tr><td class="num">104</td><td>Chitra</td><td class="num">6</td><td class="num">1</td><td>2025-02-02</td><td>Cancelled</td></tr></tbody></table></div></div>
+<h2>Expected output</h2><p class="grid-note">Expected output: 3 rows</p>
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Expected output"><table class="grid"><thead><tr><th scope="col" class="num">order_id</th><th scope="col">order_date</th></tr></thead><tbody><tr><td class="num">115</td><td>2025-04-18</td></tr><tr><td class="num">114</td><td>2025-04-12</td></tr><tr><td class="num">113</td><td>2025-04-07</td></tr></tbody></table></div>
+</div><div class="work"><h2 class="sr">Your answer</h2>
+<div class="console">
+<div class="console-top"><label for="sql-115">Your query</label><span>SQLite</span></div>
+<div class="editor"><pre aria-hidden="true"><code></code></pre><textarea id="sql-115" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="sql-115-s"></textarea></div>
+<div class="actions"><button type="button" class="" data-run>Run</button><button type="button" class="primary" data-check>Check answer</button><button type="button" data-reset>Reset</button></div>
+<p class="status" id="sql-115-s" role="status"></p><noscript><p class="status bad">Turn on JavaScript to run queries on this page.</p></noscript>
+<div class="results"></div>
+<script type="application/json">{"group":"practice","id":"p:three-latest-orders","solution":"SELECT order_id, order_date\nFROM orders\nORDER BY order_date DESC\nLIMIT 3;","ordered":true}</script>
+</div>
+<details class="reveal"><summary>Show hint</summary><div><p>Sort by date downwards, then cut the list.</p></div></details>
+<details class="reveal"><summary>Show solution</summary><div><pre class="code" tabindex="0"><code><i class="k">SELECT</i> order_id, order_date
+<i class="k">FROM</i> orders
+<i class="k">ORDER</i> <i class="k">BY</i> order_date <i class="k">DESC</i>
+<i class="k">LIMIT</i> <i class="n">3</i>;</code></pre><p>Always sort before you limit. Otherwise the three rows are arbitrary.</p></div></details>
+<p>Need a reminder? Read the lesson on <a href="../learn/limit.html">LIMIT</a>.</p>
+</div></div>
+<nav class="pager" aria-label="Previous and next question"><a href="course-and-city-pairs.html"><span>Previous question</span>Course and city pairs</a><a class="next" href="page-two-of-the-catalogue.html"><span>Next question</span>Page two of the catalogue</a></nav></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot">
+<div><a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#ffb84d"/><path d="M7 9h18M7 16h7M7 23h7" stroke="#1b1405" stroke-width="3.2" stroke-linecap="round"/><path d="M18 14.5v9l7-4.5z" fill="#1b1405"/></svg>SQL Practice Hub</a><p class="muted" style="margin-top:14px">Free SQL lessons and practice that run in your browser. No account is needed.</p></div>
+<nav aria-labelledby="f1"><h2 id="f1">Learn</h2><ul><li><a href="../learn.html">SQL lessons</a></li><li><a href="../playground.html">Playground</a></li><li><a href="../interview.html">Interview questions</a></li></ul></nav>
+<nav aria-labelledby="f2"><h2 id="f2">Practise</h2><ul><li><a href="../practice.html" aria-current="page">Practice questions</a></li><li><a href="../challenges.html">Challenges</a></li><li><a href="../quiz.html">Quiz</a></li><li><a href="../dashboard.html">My progress</a></li></ul></nav>
+<nav aria-labelledby="f3"><h2 id="f3">Site</h2><ul><li><a href="../about.html">About us</a></li><li><a href="../contact.html">Contact us</a></li><li><a href="../privacy-policy.html">Privacy policy</a></li><li><a href="../terms.html">Terms and conditions</a></li><li><a href="../disclaimer.html">Disclaimer</a></li></ul></nav>
+</div>
+<div class="foot-end"><p>Questions or a mistake to report? <a href="../contact.html">Contact us</a>.</p></div>
+</div></footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/highlight.js"></script>
+<script src="../js/sql-client.js"></script>
+<script src="../js/editor.js"></script>
+</body>
+</html>
